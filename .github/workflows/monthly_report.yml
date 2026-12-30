@@ -1,0 +1,90 @@
+# Monthly reporting run: the GitHub Actions version of a Dataiku Scenario.
+# Runs on the 1st of every month at 07:00 UTC, or on demand from the Actions tab.
+# Steps: refresh inputs -> pipeline (clean, validate, SQL) -> dashboard -> PowerPoint pack
+#        -> commit outputs (updates the live dashboard) -> email the pack (optional).
+
+name: Monthly report
+
+on:
+  schedule:
+    - cron: "0 7 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-report:
+    runs-on: ubuntu-latest
+    env:
+      MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+      MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+      MAIL_TO: ${{ secrets.MAIL_TO }}
+
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Refresh input data
+        run: python scripts/generate_data.py
+
+      - name: Run pipeline (clean, validate, model)
+        run: python scripts/pipeline.py
+
+      - name: Build dashboard
+        run: python scripts/build_dashboard.py
+
+      - name: Build PowerPoint pack
+        run: python scripts/build_report_pack.py
+
+      - name: Commit outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs data/outputs
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Monthly report run $(date -u +'%Y-%m-%d')"
+            git push
+          fi
+
+      - name: Save report pack as a run artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: monthly-report-pack
+          path: |
+            data/outputs/Meridian_Monthly_Report.pptx
+            data/outputs/monthly_report_tables.xlsx
+            data/outputs/data_quality_report.csv
+
+      - name: Email the report pack
+        if: env.MAIL_USERNAME != ''
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          secure: true
+          username: ${{ secrets.MAIL_USERNAME }}
+          password: ${{ secrets.MAIL_PASSWORD }}
+          from: Meridian Reporting <${{ secrets.MAIL_USERNAME }}>
+          to: ${{ secrets.MAIL_TO }}
+          subject: Meridian monthly budget & spend report
+          body: |
+            Hi,
+
+            This month's budget and spend report is attached.
+            Live dashboard: https://aaronsafo.github.io/finance-reporting-automation/
+
+            All data quality checks passed before this report was produced.
+            This email was sent automatically by the monthly reporting pipeline.
+          attachments: data/outputs/Meridian_Monthly_Report.pptx,data/outputs/monthly_report_tables.xlsx
