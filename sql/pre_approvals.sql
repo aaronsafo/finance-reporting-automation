@@ -17,4 +17,4 @@ SELECT q.quote_id, q.created_by, q.created_date, q.region, q.site, q.gl_code, q.
 FROM quotes q
 JOIN position p ON p.site = q.site AND p.gl_code = q.gl_code
 WHERE q.status = 'Submitted'
-ORDER BY budget_check DESC, q.amount_usd DESC;
+ORDER BY budget_check ASC, q.amount_usd DESC;  -- over-budget quotes first

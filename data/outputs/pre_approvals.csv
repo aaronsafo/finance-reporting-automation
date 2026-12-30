@@ -1,4 +1,17 @@
 quote_id,created_by,created_date,region,site,gl_code,gl_name,vendor,description,amount_usd,lom_status,rom_status,budget_remaining_usd,budget_check
+Q-10997,htanaka,2026-12-03,EMEA,LON2,630010,Electricity & Utilities,GridPower Ltd,Electricity & Utilities - LON2 - Dec 2026,43615.85,Awaiting,Approved,-11171.97,Over budget
+Q-10755,bjones,2026-12-08,EMEA,LON1,630010,Electricity & Utilities,Metro Energy,Electricity & Utilities - LON1 - Dec 2026,14398.36,Awaiting,Awaiting,-51662.93,Over budget
+Q-11285,bjones,2026-12-06,EMEA,FRA1,630020,Cooling Maintenance,CoolTech Services,Cooling Maintenance - FRA1 - Dec 2026,11845.74,Awaiting,Awaiting,9712.37,Over budget
+Q-10753,asmith,2026-12-05,EMEA,LON1,630010,Electricity & Utilities,Metro Energy,Electricity & Utilities - LON1 - Dec 2026,10914.77,Awaiting,Approved,-51662.93,Over budget
+Q-10862,htanaka,2026-12-19,EMEA,LON1,630045,Cleaning,SparkleFM,Cleaning - LON1 - Dec 2026,9837.94,Awaiting,Approved,5363.89,Over budget
+Q-10965,gmuller,2026-12-16,EMEA,LON1,630080,Network Cabling,CableWorks,Network Cabling - LON1 - Dec 2026,8951.93,Awaiting,Awaiting,-98291.56,Over budget
+Q-11040,dlee,2026-12-01,EMEA,LON2,630020,Cooling Maintenance,ArcticAir,Cooling Maintenance - LON2 - Dec 2026,6208.15,Awaiting,Awaiting,-8844.06,Over budget
+Q-11597,cpatel,2026-12-18,APAC,SIN1,630045,Cleaning,BrightClean,Cleaning - SIN1 - Dec 2026,5091.78,Awaiting,Approved,370.17,Over budget
+Q-11247,htanaka,2026-12-10,EMEA,FRA1,630010,Electricity & Utilities,Metro Energy,Electricity & Utilities - FRA1 - Dec 2026,4026.88,Awaiting,Awaiting,-20258.71,Over budget
+Q-11042,htanaka,2026-12-20,EMEA,LON2,630020,Cooling Maintenance,CoolTech Services,Cooling Maintenance - LON2 - Dec 2026,3277.67,Awaiting,Approved,-8844.06,Over budget
+Q-11558,asmith,2026-12-06,APAC,SIN1,630030,Generator Maintenance,GenServe,Generator Maintenance - SIN1 - Dec 2026,2260.4,Awaiting,Approved,1281.12,Over budget
+Q-11630,fgarcia,2026-12-03,APAC,SIN1,630055,Building Interior R&M,BuildRight,Building Interior R&M - SIN1 - Dec 2026,1275.47,Awaiting,Awaiting,-377.71,Over budget
+Q-11633,gmuller,2026-12-09,APAC,SIN1,630055,Building Interior R&M,BuildRight,Building Interior R&M - SIN1 - Dec 2026,1126.93,Awaiting,Awaiting,-377.71,Over budget
 Q-10035,asmith,2026-12-05,Americas,NYC1,630010,Electricity & Utilities,Metro Energy,Electricity & Utilities - NYC1 - Dec 2026,101418.53,Awaiting,Awaiting,333275.11,Within budget
 Q-10269,gmuller,2026-12-21,Americas,NJ2,630010,Electricity & Utilities,GridPower Ltd,Electricity & Utilities - NJ2 - Dec 2026,34067.13,Awaiting,Awaiting,71703.28,Within budget
 Q-11744,gmuller,2026-12-02,APAC,TOK1,630010,Electricity & Utilities,GridPower Ltd,Electricity & Utilities - TOK1 - Dec 2026,26266.63,Awaiting,Awaiting,159324.32,Within budget
@@ -36,16 +49,3 @@ Q-10441,cpatel,2026-12-27,Americas,NJ2,630070,Security Services,Sentinel Securit
 Q-11968,dlee,2026-12-20,APAC,TOK1,630080,Network Cabling,CableWorks,Network Cabling - TOK1 - Dec 2026,383.71,Awaiting,Approved,47483.6,Within budget
 Q-11855,gmuller,2026-12-17,APAC,TOK1,630045,Cleaning,SparkleFM,Cleaning - TOK1 - Dec 2026,214.25,Awaiting,Awaiting,20839.64,Within budget
 Q-11359,gmuller,2026-12-02,EMEA,FRA1,630045,Cleaning,BrightClean,Cleaning - FRA1 - Dec 2026,187.84,Awaiting,Approved,2020.59,Within budget
-Q-10997,htanaka,2026-12-03,EMEA,LON2,630010,Electricity & Utilities,GridPower Ltd,Electricity & Utilities - LON2 - Dec 2026,43615.85,Awaiting,Approved,-11171.97,Over budget
-Q-10755,bjones,2026-12-08,EMEA,LON1,630010,Electricity & Utilities,Metro Energy,Electricity & Utilities - LON1 - Dec 2026,14398.36,Awaiting,Awaiting,-51662.93,Over budget
-Q-11285,bjones,2026-12-06,EMEA,FRA1,630020,Cooling Maintenance,CoolTech Services,Cooling Maintenance - FRA1 - Dec 2026,11845.74,Awaiting,Awaiting,9712.37,Over budget
-Q-10753,asmith,2026-12-05,EMEA,LON1,630010,Electricity & Utilities,Metro Energy,Electricity & Utilities - LON1 - Dec 2026,10914.77,Awaiting,Approved,-51662.93,Over budget
-Q-10862,htanaka,2026-12-19,EMEA,LON1,630045,Cleaning,SparkleFM,Cleaning - LON1 - Dec 2026,9837.94,Awaiting,Approved,5363.89,Over budget
-Q-10965,gmuller,2026-12-16,EMEA,LON1,630080,Network Cabling,CableWorks,Network Cabling - LON1 - Dec 2026,8951.93,Awaiting,Awaiting,-98291.56,Over budget
-Q-11040,dlee,2026-12-01,EMEA,LON2,630020,Cooling Maintenance,ArcticAir,Cooling Maintenance - LON2 - Dec 2026,6208.15,Awaiting,Awaiting,-8844.06,Over budget
-Q-11597,cpatel,2026-12-18,APAC,SIN1,630045,Cleaning,BrightClean,Cleaning - SIN1 - Dec 2026,5091.78,Awaiting,Approved,370.17,Over budget
-Q-11247,htanaka,2026-12-10,EMEA,FRA1,630010,Electricity & Utilities,Metro Energy,Electricity & Utilities - FRA1 - Dec 2026,4026.88,Awaiting,Awaiting,-20258.71,Over budget
-Q-11042,htanaka,2026-12-20,EMEA,LON2,630020,Cooling Maintenance,CoolTech Services,Cooling Maintenance - LON2 - Dec 2026,3277.67,Awaiting,Approved,-8844.06,Over budget
-Q-11558,asmith,2026-12-06,APAC,SIN1,630030,Generator Maintenance,GenServe,Generator Maintenance - SIN1 - Dec 2026,2260.4,Awaiting,Approved,1281.12,Over budget
-Q-11630,fgarcia,2026-12-03,APAC,SIN1,630055,Building Interior R&M,BuildRight,Building Interior R&M - SIN1 - Dec 2026,1275.47,Awaiting,Awaiting,-377.71,Over budget
-Q-11633,gmuller,2026-12-09,APAC,SIN1,630055,Building Interior R&M,BuildRight,Building Interior R&M - SIN1 - Dec 2026,1126.93,Awaiting,Awaiting,-377.71,Over budget
