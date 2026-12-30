@@ -1,0 +1,51 @@
+quote_id,created_by,created_date,region,site,gl_code,gl_name,vendor,description,amount_usd,lom_status,rom_status,budget_remaining_usd,budget_check
+Q-10035,asmith,2026-12-05,Americas,NYC1,630010,Electricity & Utilities,Metro Energy,Electricity & Utilities - NYC1 - Dec 2026,101418.53,Awaiting,Awaiting,333275.11,Within budget
+Q-10269,gmuller,2026-12-21,Americas,NJ2,630010,Electricity & Utilities,GridPower Ltd,Electricity & Utilities - NJ2 - Dec 2026,34067.13,Awaiting,Awaiting,71703.28,Within budget
+Q-11744,gmuller,2026-12-02,APAC,TOK1,630010,Electricity & Utilities,GridPower Ltd,Electricity & Utilities - TOK1 - Dec 2026,26266.63,Awaiting,Awaiting,159324.32,Within budget
+Q-10067,htanaka,2026-12-03,Americas,NYC1,630020,Cooling Maintenance,CoolTech Services,Cooling Maintenance - NYC1 - Dec 2026,19661.82,Awaiting,Approved,26565.81,Within budget
+Q-11527,htanaka,2026-12-24,APAC,SIN1,630020,Cooling Maintenance,ArcticAir,Cooling Maintenance - SIN1 - Dec 2026,15509.21,Awaiting,Awaiting,18273.21,Within budget
+Q-12001,asmith,2026-12-09,APAC,SYD1,630010,Electricity & Utilities,GridPower Ltd,Electricity & Utilities - SYD1 - Dec 2026,15019.97,Awaiting,Approved,109314.71,Within budget
+Q-10442,asmith,2026-12-25,Americas,NJ2,630070,Security Services,SecureGuard,Security Services - NJ2 - Dec 2026,9584.04,Awaiting,Awaiting,17056.62,Within budget
+Q-11670,gmuller,2026-12-25,APAC,SIN1,630070,Security Services,Sentinel Security,Security Services - SIN1 - Dec 2026,7955.32,Awaiting,Awaiting,12777.99,Within budget
+Q-10721,fgarcia,2026-12-24,Americas,DAL1,630080,Network Cabling,FibreLink,Network Cabling - DAL1 - Dec 2026,7689.27,Awaiting,Approved,7733.95,Within budget
+Q-10551,asmith,2026-12-08,Americas,DAL1,630020,Cooling Maintenance,ArcticAir,Cooling Maintenance - DAL1 - Dec 2026,6623.24,Awaiting,Awaiting,18871.73,Within budget
+Q-11286,bjones,2026-12-22,EMEA,FRA1,630020,Cooling Maintenance,CoolTech Services,Cooling Maintenance - FRA1 - Dec 2026,6102.87,Awaiting,Awaiting,9712.37,Within budget
+Q-11671,fgarcia,2026-12-08,APAC,SIN1,630070,Security Services,Sentinel Security,Security Services - SIN1 - Dec 2026,5855.08,Awaiting,Approved,12777.99,Within budget
+Q-11429,asmith,2026-12-10,EMEA,FRA1,630070,Security Services,Sentinel Security,Security Services - FRA1 - Dec 2026,5489.4,Awaiting,Awaiting,10742.46,Within budget
+Q-10689,cpatel,2026-12-07,Americas,DAL1,630070,Security Services,Sentinel Security,Security Services - DAL1 - Dec 2026,5468.07,Awaiting,Approved,12800.73,Within budget
+Q-10687,ekim,2026-12-02,Americas,DAL1,630070,Security Services,SecureGuard,Security Services - DAL1 - Dec 2026,5020.81,Awaiting,Approved,12800.73,Within budget
+Q-11400,ekim,2026-12-26,EMEA,FRA1,630055,Building Interior R&M,BuildRight,Building Interior R&M - FRA1 - Dec 2026,4317.63,Awaiting,Awaiting,4831.26,Within budget
+Q-11528,htanaka,2026-12-08,APAC,SIN1,630020,Cooling Maintenance,CoolTech Services,Cooling Maintenance - SIN1 - Dec 2026,4187.57,Awaiting,Approved,18273.21,Within budget
+Q-12181,asmith,2026-12-04,APAC,SYD1,630070,Security Services,SecureGuard,Security Services - SYD1 - Dec 2026,3633.61,Awaiting,Awaiting,28888.08,Within budget
+Q-10828,htanaka,2026-12-08,EMEA,LON1,630030,Generator Maintenance,PowerBackup Co,Generator Maintenance - LON1 - Dec 2026,3045.39,Awaiting,Approved,7849.13,Within budget
+Q-12036,gmuller,2026-12-01,APAC,SYD1,630020,Cooling Maintenance,ArcticAir,Cooling Maintenance - SYD1 - Dec 2026,2935.57,Awaiting,Approved,41613.76,Within budget
+Q-12115,cpatel,2026-12-16,APAC,SYD1,630045,Cleaning,BrightClean,Cleaning - SYD1 - Dec 2026,2867.61,Awaiting,Approved,16035.94,Within budget
+Q-12002,bjones,2026-12-12,APAC,SYD1,630010,Electricity & Utilities,Metro Energy,Electricity & Utilities - SYD1 - Dec 2026,2359.71,Awaiting,Approved,109314.71,Within budget
+Q-12076,bjones,2026-12-14,APAC,SYD1,630030,Generator Maintenance,GenServe,Generator Maintenance - SYD1 - Dec 2026,2278.56,Awaiting,Approved,23432.26,Within budget
+Q-11778,bjones,2026-12-03,APAC,TOK1,630020,Cooling Maintenance,CoolTech Services,Cooling Maintenance - TOK1 - Dec 2026,2171.81,Awaiting,Approved,53613.23,Within budget
+Q-10236,cpatel,2026-12-18,Americas,NYC1,630080,Network Cabling,NetPath Solutions,Network Cabling - NYC1 - Dec 2026,2112.34,Awaiting,Approved,6851.66,Within budget
+Q-11898,ekim,2026-12-26,APAC,TOK1,630055,Building Interior R&M,BuildRight,Building Interior R&M - TOK1 - Dec 2026,1897.3,Awaiting,Awaiting,24721.76,Within budget
+Q-10654,gmuller,2026-12-23,Americas,DAL1,630055,Building Interior R&M,BuildRight,Building Interior R&M - DAL1 - Dec 2026,1692.16,Awaiting,Awaiting,5313.67,Within budget
+Q-10443,asmith,2026-12-25,Americas,NJ2,630070,Security Services,Sentinel Security,Security Services - NJ2 - Dec 2026,1312.92,Awaiting,Approved,17056.62,Within budget
+Q-11398,asmith,2026-12-16,EMEA,FRA1,630055,Building Interior R&M,BuildRight,Building Interior R&M - FRA1 - Dec 2026,1304.65,Awaiting,Approved,4831.26,Within budget
+Q-11115,asmith,2026-12-04,EMEA,LON2,630045,Cleaning,SparkleFM,Cleaning - LON2 - Dec 2026,1001.12,Awaiting,Approved,1794.58,Within budget
+Q-12150,cpatel,2026-12-18,APAC,SYD1,630055,Building Interior R&M,Interiors Plus,Building Interior R&M - SYD1 - Dec 2026,996.42,Awaiting,Awaiting,20323.77,Within budget
+Q-12216,gmuller,2026-12-12,APAC,SYD1,630080,Network Cabling,NetPath Solutions,Network Cabling - SYD1 - Dec 2026,654.0,Awaiting,Awaiting,30911.32,Within budget
+Q-10723,ekim,2026-12-06,Americas,DAL1,630080,Network Cabling,FibreLink,Network Cabling - DAL1 - Dec 2026,643.81,Awaiting,Awaiting,7733.95,Within budget
+Q-10441,cpatel,2026-12-27,Americas,NJ2,630070,Security Services,Sentinel Security,Security Services - NJ2 - Dec 2026,535.97,Awaiting,Awaiting,17056.62,Within budget
+Q-11968,dlee,2026-12-20,APAC,TOK1,630080,Network Cabling,CableWorks,Network Cabling - TOK1 - Dec 2026,383.71,Awaiting,Approved,47483.6,Within budget
+Q-11855,gmuller,2026-12-17,APAC,TOK1,630045,Cleaning,SparkleFM,Cleaning - TOK1 - Dec 2026,214.25,Awaiting,Awaiting,20839.64,Within budget
+Q-11359,gmuller,2026-12-02,EMEA,FRA1,630045,Cleaning,BrightClean,Cleaning - FRA1 - Dec 2026,187.84,Awaiting,Approved,2020.59,Within budget
+Q-10997,htanaka,2026-12-03,EMEA,LON2,630010,Electricity & Utilities,GridPower Ltd,Electricity & Utilities - LON2 - Dec 2026,43615.85,Awaiting,Approved,-11171.97,Over budget
+Q-10755,bjones,2026-12-08,EMEA,LON1,630010,Electricity & Utilities,Metro Energy,Electricity & Utilities - LON1 - Dec 2026,14398.36,Awaiting,Awaiting,-51662.93,Over budget
+Q-11285,bjones,2026-12-06,EMEA,FRA1,630020,Cooling Maintenance,CoolTech Services,Cooling Maintenance - FRA1 - Dec 2026,11845.74,Awaiting,Awaiting,9712.37,Over budget
+Q-10753,asmith,2026-12-05,EMEA,LON1,630010,Electricity & Utilities,Metro Energy,Electricity & Utilities - LON1 - Dec 2026,10914.77,Awaiting,Approved,-51662.93,Over budget
+Q-10862,htanaka,2026-12-19,EMEA,LON1,630045,Cleaning,SparkleFM,Cleaning - LON1 - Dec 2026,9837.94,Awaiting,Approved,5363.89,Over budget
+Q-10965,gmuller,2026-12-16,EMEA,LON1,630080,Network Cabling,CableWorks,Network Cabling - LON1 - Dec 2026,8951.93,Awaiting,Awaiting,-98291.56,Over budget
+Q-11040,dlee,2026-12-01,EMEA,LON2,630020,Cooling Maintenance,ArcticAir,Cooling Maintenance - LON2 - Dec 2026,6208.15,Awaiting,Awaiting,-8844.06,Over budget
+Q-11597,cpatel,2026-12-18,APAC,SIN1,630045,Cleaning,BrightClean,Cleaning - SIN1 - Dec 2026,5091.78,Awaiting,Approved,370.17,Over budget
+Q-11247,htanaka,2026-12-10,EMEA,FRA1,630010,Electricity & Utilities,Metro Energy,Electricity & Utilities - FRA1 - Dec 2026,4026.88,Awaiting,Awaiting,-20258.71,Over budget
+Q-11042,htanaka,2026-12-20,EMEA,LON2,630020,Cooling Maintenance,CoolTech Services,Cooling Maintenance - LON2 - Dec 2026,3277.67,Awaiting,Approved,-8844.06,Over budget
+Q-11558,asmith,2026-12-06,APAC,SIN1,630030,Generator Maintenance,GenServe,Generator Maintenance - SIN1 - Dec 2026,2260.4,Awaiting,Approved,1281.12,Over budget
+Q-11630,fgarcia,2026-12-03,APAC,SIN1,630055,Building Interior R&M,BuildRight,Building Interior R&M - SIN1 - Dec 2026,1275.47,Awaiting,Awaiting,-377.71,Over budget
+Q-11633,gmuller,2026-12-09,APAC,SIN1,630055,Building Interior R&M,BuildRight,Building Interior R&M - SIN1 - Dec 2026,1126.93,Awaiting,Awaiting,-377.71,Over budget

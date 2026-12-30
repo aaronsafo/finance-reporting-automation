@@ -1,0 +1,11 @@
+check,passed,critical
+API returned every record,True,True
+No duplicate quote IDs,True,True
+Every quote maps to a known site,True,True
+Every quote maps to a budgeted GL code,True,True
+No negative quote amounts,True,True
+Budget has 12 months for every site and GL,True,True
+Regions are valid in all inputs,True,True
+KPI scores between 0 and 100,True,False
+No missing usage after cleaning,True,False
+Usage has 12 months for every site and service,True,False
