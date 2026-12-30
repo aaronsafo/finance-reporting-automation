@@ -1,0 +1,289 @@
+month,region,kpi,target_pct,score_pct
+2026-01,Americas,Planned maintenance on time,90,90.9
+2026-01,Americas,Reactive response within SLA,90,93.5
+2026-01,Americas,Cooling uptime,90,97.6
+2026-01,Americas,Power uptime,90,100.0
+2026-01,Americas,Security incidents closed,90,94.2
+2026-01,Americas,Cleaning audit score,90,93.4
+2026-01,Americas,Work orders closed in month,90,95.3
+2026-01,Americas,Vendor invoices on time,90,92.5
+2026-02,Americas,Planned maintenance on time,90,92.7
+2026-02,Americas,Reactive response within SLA,90,96.6
+2026-02,Americas,Cooling uptime,90,95.7
+2026-02,Americas,Power uptime,90,100.0
+2026-02,Americas,Security incidents closed,90,96.8
+2026-02,Americas,Cleaning audit score,90,99.6
+2026-02,Americas,Work orders closed in month,90,90.7
+2026-02,Americas,Vendor invoices on time,90,97.1
+2026-03,Americas,Planned maintenance on time,90,92.1
+2026-03,Americas,Reactive response within SLA,90,96.6
+2026-03,Americas,Cooling uptime,90,97.8
+2026-03,Americas,Power uptime,90,95.2
+2026-03,Americas,Security incidents closed,90,100.0
+2026-03,Americas,Cleaning audit score,90,100.0
+2026-03,Americas,Work orders closed in month,90,99.7
+2026-03,Americas,Vendor invoices on time,90,98.1
+2026-04,Americas,Planned maintenance on time,90,100.0
+2026-04,Americas,Reactive response within SLA,90,89.3
+2026-04,Americas,Cooling uptime,90,100.0
+2026-04,Americas,Power uptime,90,91.0
+2026-04,Americas,Security incidents closed,90,92.7
+2026-04,Americas,Cleaning audit score,90,97.2
+2026-04,Americas,Work orders closed in month,90,99.9
+2026-04,Americas,Vendor invoices on time,90,90.4
+2026-05,Americas,Planned maintenance on time,90,92.9
+2026-05,Americas,Reactive response within SLA,90,95.4
+2026-05,Americas,Cooling uptime,90,94.3
+2026-05,Americas,Power uptime,90,98.4
+2026-05,Americas,Security incidents closed,90,100.0
+2026-05,Americas,Cleaning audit score,90,96.7
+2026-05,Americas,Work orders closed in month,90,92.1
+2026-05,Americas,Vendor invoices on time,90,89.8
+2026-06,Americas,Planned maintenance on time,90,93.7
+2026-06,Americas,Reactive response within SLA,90,91.2
+2026-06,Americas,Cooling uptime,90,96.9
+2026-06,Americas,Power uptime,90,96.8
+2026-06,Americas,Security incidents closed,90,93.1
+2026-06,Americas,Cleaning audit score,90,100.0
+2026-06,Americas,Work orders closed in month,90,92.1
+2026-06,Americas,Vendor invoices on time,90,94.5
+2026-07,Americas,Planned maintenance on time,90,97.6
+2026-07,Americas,Reactive response within SLA,90,98.6
+2026-07,Americas,Cooling uptime,90,100.0
+2026-07,Americas,Power uptime,90,96.7
+2026-07,Americas,Security incidents closed,90,99.2
+2026-07,Americas,Cleaning audit score,90,92.3
+2026-07,Americas,Work orders closed in month,90,98.7
+2026-07,Americas,Vendor invoices on time,90,98.6
+2026-08,Americas,Planned maintenance on time,90,100.0
+2026-08,Americas,Reactive response within SLA,90,88.3
+2026-08,Americas,Cooling uptime,90,91.4
+2026-08,Americas,Power uptime,90,98.3
+2026-08,Americas,Security incidents closed,90,84.4
+2026-08,Americas,Cleaning audit score,90,97.0
+2026-08,Americas,Work orders closed in month,90,99.2
+2026-08,Americas,Vendor invoices on time,90,92.7
+2026-09,Americas,Planned maintenance on time,90,93.3
+2026-09,Americas,Reactive response within SLA,90,90.7
+2026-09,Americas,Cooling uptime,90,92.9
+2026-09,Americas,Power uptime,90,93.0
+2026-09,Americas,Security incidents closed,90,92.3
+2026-09,Americas,Cleaning audit score,90,92.0
+2026-09,Americas,Work orders closed in month,90,93.9
+2026-09,Americas,Vendor invoices on time,90,93.9
+2026-10,Americas,Planned maintenance on time,90,100.0
+2026-10,Americas,Reactive response within SLA,90,93.4
+2026-10,Americas,Cooling uptime,90,96.4
+2026-10,Americas,Power uptime,90,92.7
+2026-10,Americas,Security incidents closed,90,92.6
+2026-10,Americas,Cleaning audit score,90,88.2
+2026-10,Americas,Work orders closed in month,90,88.7
+2026-10,Americas,Vendor invoices on time,90,90.2
+2026-11,Americas,Planned maintenance on time,90,95.7
+2026-11,Americas,Reactive response within SLA,90,99.3
+2026-11,Americas,Cooling uptime,90,87.9
+2026-11,Americas,Power uptime,90,92.8
+2026-11,Americas,Security incidents closed,90,89.5
+2026-11,Americas,Cleaning audit score,90,93.9
+2026-11,Americas,Work orders closed in month,90,99.3
+2026-11,Americas,Vendor invoices on time,90,93.2
+2026-12,Americas,Planned maintenance on time,90,94.8
+2026-12,Americas,Reactive response within SLA,90,100.0
+2026-12,Americas,Cooling uptime,90,96.8
+2026-12,Americas,Power uptime,90,92.0
+2026-12,Americas,Security incidents closed,90,95.6
+2026-12,Americas,Cleaning audit score,90,91.7
+2026-12,Americas,Work orders closed in month,90,96.7
+2026-12,Americas,Vendor invoices on time,90,97.1
+2026-01,EMEA,Planned maintenance on time,90,87.5
+2026-01,EMEA,Reactive response within SLA,90,93.7
+2026-01,EMEA,Cooling uptime,90,92.5
+2026-01,EMEA,Power uptime,90,95.2
+2026-01,EMEA,Security incidents closed,90,96.3
+2026-01,EMEA,Cleaning audit score,90,94.9
+2026-01,EMEA,Work orders closed in month,90,91.8
+2026-01,EMEA,Vendor invoices on time,90,96.7
+2026-02,EMEA,Planned maintenance on time,90,89.5
+2026-02,EMEA,Reactive response within SLA,90,87.7
+2026-02,EMEA,Cooling uptime,90,80.2
+2026-02,EMEA,Power uptime,90,92.7
+2026-02,EMEA,Security incidents closed,90,89.7
+2026-02,EMEA,Cleaning audit score,90,94.6
+2026-02,EMEA,Work orders closed in month,90,85.1
+2026-02,EMEA,Vendor invoices on time,90,90.4
+2026-03,EMEA,Planned maintenance on time,90,94.9
+2026-03,EMEA,Reactive response within SLA,90,88.9
+2026-03,EMEA,Cooling uptime,90,94.6
+2026-03,EMEA,Power uptime,90,90.8
+2026-03,EMEA,Security incidents closed,90,92.9
+2026-03,EMEA,Cleaning audit score,90,95.4
+2026-03,EMEA,Work orders closed in month,90,96.8
+2026-03,EMEA,Vendor invoices on time,90,93.4
+2026-04,EMEA,Planned maintenance on time,90,89.7
+2026-04,EMEA,Reactive response within SLA,90,91.2
+2026-04,EMEA,Cooling uptime,90,95.5
+2026-04,EMEA,Power uptime,90,88.9
+2026-04,EMEA,Security incidents closed,90,92.3
+2026-04,EMEA,Cleaning audit score,90,91.5
+2026-04,EMEA,Work orders closed in month,90,92.6
+2026-04,EMEA,Vendor invoices on time,90,89.0
+2026-05,EMEA,Planned maintenance on time,90,85.6
+2026-05,EMEA,Reactive response within SLA,90,95.1
+2026-05,EMEA,Cooling uptime,90,96.9
+2026-05,EMEA,Power uptime,90,85.8
+2026-05,EMEA,Security incidents closed,90,94.5
+2026-05,EMEA,Cleaning audit score,90,97.3
+2026-05,EMEA,Work orders closed in month,90,95.4
+2026-05,EMEA,Vendor invoices on time,90,91.3
+2026-06,EMEA,Planned maintenance on time,90,89.2
+2026-06,EMEA,Reactive response within SLA,90,93.3
+2026-06,EMEA,Cooling uptime,90,94.0
+2026-06,EMEA,Power uptime,90,93.4
+2026-06,EMEA,Security incidents closed,90,92.3
+2026-06,EMEA,Cleaning audit score,90,88.7
+2026-06,EMEA,Work orders closed in month,90,94.7
+2026-06,EMEA,Vendor invoices on time,90,94.9
+2026-07,EMEA,Planned maintenance on time,90,93.8
+2026-07,EMEA,Reactive response within SLA,90,93.4
+2026-07,EMEA,Cooling uptime,90,99.7
+2026-07,EMEA,Power uptime,90,90.5
+2026-07,EMEA,Security incidents closed,90,98.1
+2026-07,EMEA,Cleaning audit score,90,90.1
+2026-07,EMEA,Work orders closed in month,90,97.4
+2026-07,EMEA,Vendor invoices on time,90,97.9
+2026-08,EMEA,Planned maintenance on time,90,91.8
+2026-08,EMEA,Reactive response within SLA,90,99.6
+2026-08,EMEA,Cooling uptime,90,94.9
+2026-08,EMEA,Power uptime,90,89.5
+2026-08,EMEA,Security incidents closed,90,91.5
+2026-08,EMEA,Cleaning audit score,90,97.5
+2026-08,EMEA,Work orders closed in month,90,96.7
+2026-08,EMEA,Vendor invoices on time,90,88.8
+2026-09,EMEA,Planned maintenance on time,90,92.4
+2026-09,EMEA,Reactive response within SLA,90,93.8
+2026-09,EMEA,Cooling uptime,90,91.0
+2026-09,EMEA,Power uptime,90,100.0
+2026-09,EMEA,Security incidents closed,90,93.9
+2026-09,EMEA,Cleaning audit score,90,92.8
+2026-09,EMEA,Work orders closed in month,90,97.8
+2026-09,EMEA,Vendor invoices on time,90,91.5
+2026-10,EMEA,Planned maintenance on time,90,97.0
+2026-10,EMEA,Reactive response within SLA,90,86.3
+2026-10,EMEA,Cooling uptime,90,91.2
+2026-10,EMEA,Power uptime,90,97.2
+2026-10,EMEA,Security incidents closed,90,99.3
+2026-10,EMEA,Cleaning audit score,90,89.9
+2026-10,EMEA,Work orders closed in month,90,89.4
+2026-10,EMEA,Vendor invoices on time,90,95.3
+2026-11,EMEA,Planned maintenance on time,90,90.5
+2026-11,EMEA,Reactive response within SLA,90,91.9
+2026-11,EMEA,Cooling uptime,90,96.5
+2026-11,EMEA,Power uptime,90,90.8
+2026-11,EMEA,Security incidents closed,90,85.1
+2026-11,EMEA,Cleaning audit score,90,87.8
+2026-11,EMEA,Work orders closed in month,90,93.0
+2026-11,EMEA,Vendor invoices on time,90,85.5
+2026-12,EMEA,Planned maintenance on time,90,91.8
+2026-12,EMEA,Reactive response within SLA,90,87.4
+2026-12,EMEA,Cooling uptime,90,99.6
+2026-12,EMEA,Power uptime,90,100.0
+2026-12,EMEA,Security incidents closed,90,88.8
+2026-12,EMEA,Cleaning audit score,90,94.0
+2026-12,EMEA,Work orders closed in month,90,89.2
+2026-12,EMEA,Vendor invoices on time,90,91.8
+2026-01,APAC,Planned maintenance on time,90,97.2
+2026-01,APAC,Reactive response within SLA,90,88.1
+2026-01,APAC,Cooling uptime,90,88.9
+2026-01,APAC,Power uptime,90,86.2
+2026-01,APAC,Security incidents closed,90,94.6
+2026-01,APAC,Cleaning audit score,90,76.9
+2026-01,APAC,Work orders closed in month,90,88.2
+2026-01,APAC,Vendor invoices on time,90,89.8
+2026-02,APAC,Planned maintenance on time,90,87.4
+2026-02,APAC,Reactive response within SLA,90,93.5
+2026-02,APAC,Cooling uptime,90,94.8
+2026-02,APAC,Power uptime,90,84.4
+2026-02,APAC,Security incidents closed,90,98.4
+2026-02,APAC,Cleaning audit score,90,84.3
+2026-02,APAC,Work orders closed in month,90,95.2
+2026-02,APAC,Vendor invoices on time,90,90.6
+2026-03,APAC,Planned maintenance on time,90,88.0
+2026-03,APAC,Reactive response within SLA,90,88.4
+2026-03,APAC,Cooling uptime,90,89.9
+2026-03,APAC,Power uptime,90,90.8
+2026-03,APAC,Security incidents closed,90,86.3
+2026-03,APAC,Cleaning audit score,90,89.1
+2026-03,APAC,Work orders closed in month,90,86.9
+2026-03,APAC,Vendor invoices on time,90,85.1
+2026-04,APAC,Planned maintenance on time,90,86.7
+2026-04,APAC,Reactive response within SLA,90,85.4
+2026-04,APAC,Cooling uptime,90,88.3
+2026-04,APAC,Power uptime,90,91.7
+2026-04,APAC,Security incidents closed,90,90.5
+2026-04,APAC,Cleaning audit score,90,97.9
+2026-04,APAC,Work orders closed in month,90,81.2
+2026-04,APAC,Vendor invoices on time,90,91.9
+2026-05,APAC,Planned maintenance on time,90,90.0
+2026-05,APAC,Reactive response within SLA,90,93.3
+2026-05,APAC,Cooling uptime,90,92.9
+2026-05,APAC,Power uptime,90,89.3
+2026-05,APAC,Security incidents closed,90,90.7
+2026-05,APAC,Cleaning audit score,90,87.0
+2026-05,APAC,Work orders closed in month,90,92.5
+2026-05,APAC,Vendor invoices on time,90,82.5
+2026-06,APAC,Planned maintenance on time,90,93.1
+2026-06,APAC,Reactive response within SLA,90,89.9
+2026-06,APAC,Cooling uptime,90,88.1
+2026-06,APAC,Power uptime,90,89.1
+2026-06,APAC,Security incidents closed,90,89.4
+2026-06,APAC,Cleaning audit score,90,95.2
+2026-06,APAC,Work orders closed in month,90,100.0
+2026-06,APAC,Vendor invoices on time,90,94.9
+2026-07,APAC,Planned maintenance on time,90,87.7
+2026-07,APAC,Reactive response within SLA,90,77.5
+2026-07,APAC,Cooling uptime,90,92.7
+2026-07,APAC,Power uptime,90,86.3
+2026-07,APAC,Security incidents closed,90,85.0
+2026-07,APAC,Cleaning audit score,90,89.7
+2026-07,APAC,Work orders closed in month,90,93.2
+2026-07,APAC,Vendor invoices on time,90,83.6
+2026-08,APAC,Planned maintenance on time,90,87.1
+2026-08,APAC,Reactive response within SLA,90,77.3
+2026-08,APAC,Cooling uptime,90,90.2
+2026-08,APAC,Power uptime,90,95.7
+2026-08,APAC,Security incidents closed,90,84.4
+2026-08,APAC,Cleaning audit score,90,99.4
+2026-08,APAC,Work orders closed in month,90,83.8
+2026-08,APAC,Vendor invoices on time,90,81.9
+2026-09,APAC,Planned maintenance on time,90,89.8
+2026-09,APAC,Reactive response within SLA,90,85.5
+2026-09,APAC,Cooling uptime,90,89.8
+2026-09,APAC,Power uptime,90,89.7
+2026-09,APAC,Security incidents closed,90,89.2
+2026-09,APAC,Cleaning audit score,90,86.6
+2026-09,APAC,Work orders closed in month,90,91.7
+2026-09,APAC,Vendor invoices on time,90,88.7
+2026-10,APAC,Planned maintenance on time,90,94.4
+2026-10,APAC,Reactive response within SLA,90,89.3
+2026-10,APAC,Cooling uptime,90,86.1
+2026-10,APAC,Power uptime,90,83.2
+2026-10,APAC,Security incidents closed,90,89.3
+2026-10,APAC,Cleaning audit score,90,84.9
+2026-10,APAC,Work orders closed in month,90,84.6
+2026-10,APAC,Vendor invoices on time,90,92.1
+2026-11,APAC,Planned maintenance on time,90,82.9
+2026-11,APAC,Reactive response within SLA,90,95.6
+2026-11,APAC,Cooling uptime,90,90.6
+2026-11,APAC,Power uptime,90,89.8
+2026-11,APAC,Security incidents closed,90,85.9
+2026-11,APAC,Cleaning audit score,90,93.1
+2026-11,APAC,Work orders closed in month,90,90.0
+2026-11,APAC,Vendor invoices on time,90,87.3
+2026-12,APAC,Planned maintenance on time,90,90.8
+2026-12,APAC,Reactive response within SLA,90,83.3
+2026-12,APAC,Cooling uptime,90,83.5
+2026-12,APAC,Power uptime,90,85.5
+2026-12,APAC,Security incidents closed,90,91.4
+2026-12,APAC,Cleaning audit score,90,90.0
+2026-12,APAC,Work orders closed in month,90,94.2
+2026-12,APAC,Vendor invoices on time,90,86.3
